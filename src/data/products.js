@@ -248,16 +248,17 @@ export const productsData = [
   },
   {
     id: "prod-12",
-    name: "Stainless Steel Braided Vibration Absorber 1-3/8\" ODF",
+    name: "Stainless Steel Braided Vibration Absorber / Eliminator",
     category: "Copper & Piping",
     subcategory: "Vibration Dampers",
     image: "/images/products/product_12.png",
-    price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    price: "₦8,000 - ₦27,000",
+    sizeRange: "3/8\" to 1 5/8\"",
+    featured: true,
     badge: "Shockproof",
     shortSpec: "Flexible corrugated metal hose with stainless braid and copper sweat connections.",
     specs: [
-      "Size 1-3/8\" ODF copper tube connection",
+      "Available Sizes: 3/8\", 1/2\", 5/8\", 3/4\", 7/8\", 1 1/8\", 1 3/8\", 1 5/8\"",
       "Eliminates compressor vibration transfer through copper piping",
       "Prevents pipe fatigue, stress fractures, and refrigerant leaks",
       "Hermetically soldered with 100% helium pressure test verification"

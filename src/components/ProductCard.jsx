@@ -7,7 +7,7 @@ export default function ProductCard({ product, onSelectForQuote }) {
 
   // Pre-filled WhatsApp message for wholesale inquiries
   const whatsappText = encodeURIComponent(
-    `Hello Ken2Citi Cool Technical Services!\n\nI want to inquire about wholesale/bulk pricing for:\n*Product:* ${product.name}\n*Category:* ${product.category}\n*Subcategory:* ${product.subcategory || 'Technical Supplies'}\n*Packaging:* ${product.packaging || 'Wholesale Lot'}\n\nPlease share current price per unit/carton and availability at your Ebute-Metta warehouse.`
+    `Hello Ken2Citi Cool Technical Services!\n\nI want to inquire about wholesale/bulk pricing for:\n*Product:* ${product.name}\n*Category:* ${product.category}\n*Size Range:* ${product.sizeRange || 'Standard'}\n*Price Reference:* ${product.price}\n*Packaging:* ${product.packaging || 'Wholesale Lot'}\n\nPlease share current price per unit/carton and availability at your Ebute-Metta warehouse.`
   );
   const whatsappUrl = `https://wa.me/${companyContactInfo.whatsappNumber.replace(/[^0-9]/g, '')}?text=${whatsappText}`;
 
@@ -57,9 +57,19 @@ export default function ProductCard({ product, onSelectForQuote }) {
             </h3>
 
             {/* Short Spec Summary */}
-            <p className="text-xs text-slate-600 line-clamp-2 mb-3 leading-relaxed">
+            <p className="text-xs text-slate-600 line-clamp-2 mb-2 leading-relaxed">
               {product.shortSpec}
             </p>
+
+            {/* Size Range if available */}
+            {product.sizeRange && (
+              <div className="flex items-center gap-1.5 text-[11px] mb-2.5">
+                <span className="font-semibold text-slate-500">Size Range:</span>
+                <span className="font-bold text-brand-green bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200/60">
+                  {product.sizeRange}
+                </span>
+              </div>
+            )}
 
             {/* Packaging summary if available */}
             {product.packaging && (
@@ -155,6 +165,12 @@ export default function ProductCard({ product, onSelectForQuote }) {
                 <p className="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
                   {product.shortSpec}
                 </p>
+                {product.sizeRange && (
+                  <div className="mt-2.5 inline-flex items-center gap-2 text-xs font-semibold text-slate-700 bg-emerald-50 px-3 py-1 rounded-lg border border-emerald-200/60">
+                    <span className="text-slate-500">Size Range:</span>
+                    <span className="font-bold text-brand-green">{product.sizeRange}</span>
+                  </div>
+                )}
               </div>
 
               {/* Technical Specifications */}
