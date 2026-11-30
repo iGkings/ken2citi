@@ -39,14 +39,14 @@ export const productCategories = [
 export const productsData = [
   {
     id: "prod-01",
-    name: "Air Conditioning Cleaning Cover Q-532 Medium",
+    name: "Fridge Compressor",
     category: "Maintenance & Spares",
     subcategory: "Service Accessories",
-    image: "/images/products/product_1.png",
+    image: "/images/products/fridge-compressors2.jpg",
     price: "Wholesale & Bulk Price on Request",
     featured: true,
     badge: "Service Essential",
-    shortSpec: "Waterproof protective cleaning cover bag for 9,000 to 18,000 BTU split air conditioners.",
+    shortSpec: "",
     specs: [
       "Fits split ACs with circumference under 2.4 meters",
       "Environmental protection fabric, non-toxic and odor-free",
@@ -63,7 +63,7 @@ export const productsData = [
     subcategory: "Compressor Lubricant",
     image: "/images/products/product_2.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: true,
+    featured: false,
     badge: "OEM Approved",
     shortSpec: "High-grade Polyol Ester (POE) synthetic lubricant for HFC refrigeration and AC compressors.",
     specs: [
@@ -101,7 +101,7 @@ export const productsData = [
     subcategory: "Charging Equipment",
     image: "/images/products/product_4.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: true,
+    featured: false,
     badge: "High Pressure",
     shortSpec: "Color-coded 3-hose set (Red, Yellow, Blue) with 800 PSI working / 4000 PSI burst pressure.",
     specs: [
@@ -139,7 +139,7 @@ export const productsData = [
     subcategory: "Chemical Cleaners",
     image: "/images/products/product_6.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: true,
+    featured: false,
     badge: "Coil Protection",
     shortSpec: "External self-rinsing specialized coil cleaner that dissolves dirt, grease, and oxidation.",
     specs: [
@@ -153,7 +153,7 @@ export const productsData = [
   },
   {
     id: "prod-07",
-    name: "EK Liquid Line Filter Drier 1/2\" SAE Flare",
+    name: "Emerson Drier",
     category: "Valves & Controls",
     subcategory: "Filter Driers",
     image: "/images/products/product_7.png",
@@ -171,22 +171,22 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-08",
-    name: "Flow Controls EK-164 Liquid Line Filter-Drier 1/2\" Flare",
-    category: "Valves & Controls",
-    subcategory: "Filter Driers",
-    image: "/images/products/product_8.png",
+    id: "prod-01",
+    name: "Fridge Compressor",
+    category: "Maintenance & Spares",
+    subcategory: "Service Accessories",
+    image: "/images/products/fridge-compressors.jpg",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
-    badge: "Acid Removal",
-    shortSpec: "Premium solid-core filter drier designed for commercial cooling and cold room installations.",
+    featured: true,
+    badge: "Service Essential",
+    shortSpec: "",
     specs: [
-      "Flow Controls genuine EK-164 series desiccant core",
-      "Captures sludge, metal shavings, and moisture contaminants",
-      "High flow capacity with minimal refrigerant pressure drop",
-      "Engineered for POE and mineral oil systems"
+      "Fits split ACs with circumference under 2.4 meters",
+      "Environmental protection fabric, non-toxic and odor-free",
+      "Integrated drainage funnel with leak-proof pipe outlet",
+      "Washable, reusable, and durable for routine technician servicing"
     ],
-    packaging: "Individual box / 20 pcs per case",
+    packaging: "Individual zip pouch / 50 pcs per wholesale carton",
     bulkAvailable: true
   },
   {
@@ -196,7 +196,7 @@ export const productsData = [
     subcategory: "Compressor Lubricant",
     image: "/images/products/product_9.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: true,
+    featured: false,
     badge: "High Performance",
     shortSpec: "Premium synthetic automotive and light commercial AC compressor lubricant for R134a.",
     specs: [
@@ -234,7 +234,7 @@ export const productsData = [
     subcategory: "Refrigerant Gases",
     image: "/images/products/product_11.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: true,
+    featured: false,
     badge: "100% Pure Gas",
     shortSpec: "High-performance HFC refrigerant for low and medium temperature commercial refrigeration.",
     specs: [
@@ -248,12 +248,12 @@ export const productsData = [
   },
   {
     id: "prod-12",
-    name: "Stainless Steel Braided Vibration Absorber / Eliminator",
+    name: "Vibration tube",
     category: "Copper & Piping",
     subcategory: "Vibration Dampers",
     image: "/images/products/product_12.png",
     price: "₦8,000 - ₦27,000",
-    sizeRange: "3/8\" to 1 5/8\"",
+    sizeRange: "3/8\" to 15/8\"",
     featured: true,
     badge: "Shockproof",
     shortSpec: "Flexible corrugated metal hose with stainless braid and copper sweat connections.",
@@ -273,7 +273,7 @@ export const productsData = [
     subcategory: "Foam Tapes",
     image: "/images/products/product_13.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: true,
+    featured: false,
     badge: "Top Seller",
     shortSpec: "Closed-cell nitrile rubber insulating tape for valves, tees, and tight AC pipe connections.",
     specs: [
@@ -287,7 +287,7 @@ export const productsData = [
   },
   {
     id: "prod-14",
-    name: "Heavy-Duty Non-Adhesive AC Copper Pipe Wrapping Tape",
+    name: "A/C Wrapping tape",
     category: "Insulation & Tapes",
     subcategory: "Pipe Wrapping",
     image: "/images/products/product_14.png",
@@ -325,10 +325,10 @@ export const productsData = [
   },
   {
     id: "prod-16",
-    name: "HVAC Premium Elastomeric Condensation-Proof Foam Tape",
+    name: "Flux Powder",
     category: "Insulation & Tapes",
     subcategory: "Foam Tapes",
-    image: "/images/products/product_16.png",
+    image: "/images/products/flux-powder.jpg",
     price: "Wholesale & Bulk Price on Request",
     featured: false,
     badge: "Weather Proof",
@@ -344,10 +344,10 @@ export const productsData = [
   },
   {
     id: "prod-17",
-    name: "Gulf-O-Flex Self-Adhesive Reinforcement Insulation Tape",
+    name: "Amflex Insulation Sheet",
     category: "Insulation & Tapes",
     subcategory: "Foam Tapes",
-    image: "/images/products/product_17.png",
+    image: "/images/products/amflex-insulation-sheet.jpg",
     price: "Wholesale & Bulk Price on Request",
     featured: false,
     badge: "Gulf-O-Flex",
@@ -368,7 +368,7 @@ export const productsData = [
     subcategory: "Welding & Brazing",
     image: "/images/products/product_18.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: true,
+    featured: false,
     badge: "Brazing Master",
     shortSpec: "Heavy-duty dual valve welding and copper tube brazing torch gun for refrigeration technicians.",
     specs: [
@@ -382,10 +382,10 @@ export const productsData = [
   },
   {
     id: "prod-19",
-    name: "Heavy-Duty Stainless Steel Braided Vibration Absorber 2\" ODF",
+    name: "Vacuum Pump",
     category: "Copper & Piping",
     subcategory: "Vibration Dampers",
-    image: "/images/products/product_19.png",
+    image: "/images/products/vacuum-pump.jpg",
     price: "Wholesale & Bulk Price on Request",
     featured: false,
     badge: "Large Diameter",
@@ -399,25 +399,25 @@ export const productsData = [
     packaging: "Heavy reinforced box packaging",
     bulkAvailable: true
   },
-  {
-    id: "prod-20",
-    name: "EMERSON Thermostatic Expansion Valve (TXV) with Equalizer",
-    category: "Valves & Controls",
-    subcategory: "Expansion Valves",
-    image: "/images/products/product_20.png",
-    price: "Wholesale & Bulk Price on Request",
-    featured: true,
-    badge: "EMERSON Original",
-    shortSpec: "Precision refrigerant metering valve with external equalizer for balanced cooling cycles.",
-    specs: [
-      "Emerson Climate Technologies genuine manufacturing",
-      "Brass forged body with stainless steel power element",
-      "Maintains constant superheat across fluctuating evaporator loads",
-      "Ideal for walk-in cold rooms, freezers, and commercial air handlers"
-    ],
-    packaging: "Genuine Emerson branded box with instruction sheet",
-    bulkAvailable: true
-  },
+  /*   {
+      id: "prod-20",
+      name: "EMERSON Thermostatic Expansion Valve (TXV) with Equalizer",
+      category: "Valves & Controls",
+      subcategory: "Expansion Valves",
+      image: "/images/products/product_20.png",
+      price: "Wholesale & Bulk Price on Request",
+      featured: true,
+      badge: "EMERSON Original",
+      shortSpec: "Precision refrigerant metering valve with external equalizer for balanced cooling cycles.",
+      specs: [
+        "Emerson Climate Technologies genuine manufacturing",
+        "Brass forged body with stainless steel power element",
+        "Maintains constant superheat across fluctuating evaporator loads",
+        "Ideal for walk-in cold rooms, freezers, and commercial air handlers"
+      ],
+      packaging: "Genuine Emerson branded box with instruction sheet",
+      bulkAvailable: true
+    }, */
   {
     id: "prod-21",
     name: "SH-466 1-Way Manifold Pressure Gauge (R410A / R22 / R134a / R404A)",
@@ -439,12 +439,12 @@ export const productsData = [
   },
   {
     id: "prod-22",
-    name: "1/4\" Copper Access Pin Valves (Schrader Valves with Copper Tube)",
+    name: "Charging Valve",
     category: "Copper & Piping",
     subcategory: "Fittings & Valves",
     image: "/images/products/product_22.png",
-    price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    price: "₦500",
+    featured: true,
     badge: "Bulk Pack",
     shortSpec: "Refrigeration service charging ports with copper tube extension and brass valve caps.",
     specs: [
@@ -458,16 +458,16 @@ export const productsData = [
   },
   {
     id: "prod-23",
-    name: "Aeroflex / C-FLEX Closed-Cell Rubber Insulation Pipe Tube (3/8\")",
+    name: "Amaflex tube insulation",
     category: "Insulation & Tapes",
     subcategory: "Pipe Insulation",
-    image: "/images/products/product_23.png",
-    price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    image: "/images/products/amflex-insulation-tube.jpg",
+    price: "₦2,600 - ₦9,000",
+    featured: true,
     badge: "Thermal Barrier",
     shortSpec: "High-grade flexible elastomeric foam tube for copper pipe thermal insulation.",
     specs: [
-      "3/8\" inner diameter for standard split AC liquid/suction lines",
+      "1/4 - 13/8. inner diameter for standard split AC liquid/suction lines",
       "Closed-cell structure prevents moisture absorption and sweating",
       "Built-in fire retardant properties meeting safety regulations",
       "Supplied in standard 6-foot lengths (bundles of 50 tubes)"
@@ -500,8 +500,8 @@ export const productsData = [
     category: "Gases & Chemicals",
     subcategory: "Compressor Lubricant",
     image: "/images/products/product_25.png",
-    price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    price: "₦15,000",
+    featured: true,
     badge: "Deep Vacuum",
     shortSpec: "Low vapor pressure specialized lubricant engineered for rotary vane vacuum pumps.",
     specs: [
@@ -520,7 +520,7 @@ export const productsData = [
     subcategory: "Vacuum Equipment",
     image: "/images/products/product_26.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: true,
+    featured: false,
     badge: "Industry Standard",
     shortSpec: "Reliable single-stage rotary vacuum pump complete with lubricating oil bottle.",
     specs: [
@@ -539,7 +539,7 @@ export const productsData = [
     subcategory: "Gauges & Manifolds",
     image: "/images/products/product_27.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: true,
+    featured: false,
     badge: "Complete Kit",
     shortSpec: "Dual gauge manifold with visual sight glass, hanging hook, and 3-color charging hoses.",
     specs: [
@@ -558,7 +558,7 @@ export const productsData = [
     subcategory: "Flaring Tools",
     image: "/images/products/product_28.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: true,
+    featured: false,
     badge: "Contractor Kit",
     shortSpec: "Professional heavy-duty flaring and swaging set in durable molded carry case.",
     specs: [
@@ -577,7 +577,7 @@ export const productsData = [
     subcategory: "Gauges & Manifolds",
     image: "/images/products/product_29.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: true,
+    featured: false,
     badge: "VALUE Original",
     shortSpec: "Accurate anti-collision manifold gauge system in heavy-duty blow-molded case.",
     specs: [
@@ -591,11 +591,11 @@ export const productsData = [
   },
   {
     id: "prod-30",
-    name: "Pancake Dehydrated Pure Copper Refrigeration Tube Coils",
+    name: "Refrigeration Copper Pipe Maksal Original",
     category: "Copper & Piping",
     subcategory: "Copper Tubing",
     image: "/images/products/product_30.png",
-    price: "Wholesale & Bulk Price on Request",
+    price: "₦41,000 - ₦280,000",
     featured: true,
     badge: "Pure Copper",
     shortSpec: "Dehydrated, seamless soft annealed pure copper coils with sealed end plugs.",
@@ -610,12 +610,12 @@ export const productsData = [
   },
   {
     id: "prod-31",
-    name: "High-Tension Blue PVC / Vinyl Protective Pipe Bundling Roll",
+    name: "Cold Room Curtain",
     category: "Insulation & Tapes",
     subcategory: "Pipe Wrapping",
     image: "/images/products/product_31.png",
-    price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    price: "₦1,200",
+    featured: true,
     badge: "Bulk Roll",
     shortSpec: "Extra-long industrial strapping tape for bundling copper tubes, drains, and electrical cables.",
     specs: [
@@ -632,9 +632,9 @@ export const productsData = [
     name: "EMKARATE RL 68H Synthetic POE Refrigerant Lubricant (1L)",
     category: "Gases & Chemicals",
     subcategory: "Compressor Lubricant",
-    image: "/images/products/product_32.png",
-    price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    image: "/images/products/emkarate-oil RL-68H.jpg",
+    price: "₦15,000",
+    featured: true,
     badge: "1 Litre Can",
     shortSpec: "OEM approved ISO 68 viscosity polyol ester lubricant for hermetic & scroll compressors.",
     specs: [
@@ -652,8 +652,8 @@ export const productsData = [
     category: "Insulation & Tapes",
     subcategory: "PVC Tapes",
     image: "/images/products/product_33.png",
-    price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    price: "₦4,000",
+    featured: true,
     badge: "All Weather",
     shortSpec: "Industrial-grade electrical and pipe joint sealing PVC tape by Rubber World Industries.",
     specs: [
@@ -667,10 +667,10 @@ export const productsData = [
   },
   {
     id: "prod-34",
-    name: "Refrigeration Dual Pressure Controller & Safety Cutout Switch",
+    name: "Air Conditioner Bracket",
     category: "Valves & Controls",
     subcategory: "Safety Controls",
-    image: "/images/products/product_34.png",
+    image: "/images/products/air-conditioner-bracket.jpg",
     price: "Wholesale & Bulk Price on Request",
     featured: false,
     badge: "Heavy Duty",
