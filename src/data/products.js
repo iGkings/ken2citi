@@ -39,31 +39,88 @@ export const productCategories = [
 export const productsData = [
   {
     id: "prod-01",
-    name: "Fridge Compressor",
-    category: "Maintenance & Spares",
-    subcategory: "Service Accessories",
-    image: "/images/products/fridge-compressors2.jpg",
+    name: "Fiberglass Thermal & Acoustic Insulation Roll",
+    category: "Insulation & Tapes",
+    subcategory: "Thermal & Duct Insulation",
+    image: "/images/products/Fiber-glass.jpeg",
     price: "Wholesale & Bulk Price on Request",
     featured: true,
-    badge: "Service Essential",
-    shortSpec: "",
+    badge: "Thermal & Acoustic",
+    shortSpec: "High-density glass wool insulation blanket for HVAC air ducts, cold rooms, roofs, and industrial piping.",
     specs: [
-      "Fits split ACs with circumference under 2.4 meters",
-      "Environmental protection fabric, non-toxic and odor-free",
-      "Integrated drainage funnel with leak-proof pipe outlet",
-      "Washable, reusable, and durable for routine technician servicing"
+      "Excellent thermal resistance reducing cooling energy loss in ducting",
+      "Effective acoustic sound absorption for HVAC air handlers and machinery",
+      "Non-combustible, moisture-resistant, and durable fiberglass mat",
+      "Available in multiple thicknesses and densities for commercial installations"
     ],
-    packaging: "Individual zip pouch / 50 pcs per wholesale carton",
+    packaging: "Compressed poly-wrapped rolls / Bulk bundle supply",
     bulkAvailable: true
   },
   {
     id: "prod-02",
+    name: "Pure Copper Straight Pipe (Rigid HVAC Tubing)",
+    category: "Copper & Piping",
+    subcategory: "Copper Tubing",
+    image: "/images/products/copper-staight-pip.jpg",
+    price: "Wholesale & Bulk Price on Request",
+    featured: true,
+    badge: "100% Pure Copper",
+    shortSpec: "Seamless hard-drawn pure copper straight pipes with sealed end caps for commercial HVAC and refrigeration lines.",
+    specs: [
+      "100% pure electrolytic grade copper manufactured to ASTM B280 standards",
+      "Internally cleaned, dehydrated, and capped to keep out dust and moisture",
+      "Rigid straight lengths ideal for central AC, VRF systems, and cold rooms",
+      "Available in standard fractional outer diameters and wall thicknesses"
+    ],
+    packaging: "Capped straight lengths / Bundled wholesale packs",
+    bulkAvailable: true
+  },
+  {
+    id: "prod-03",
+    name: "Copper Elbows, U-Bends & Coupling Sockets",
+    category: "Copper & Piping",
+    subcategory: "Copper Fittings",
+    image: "/images/products/copper-elbow-socket.jpg",
+    price: "Wholesale & Bulk Price on Request",
+    featured: true,
+    badge: "100% Pure Copper",
+    shortSpec: "Precision-formed 90°/45° copper elbows, return U-bends, and straight sockets for brazing HVAC pipework.",
+    specs: [
+      "Pure seamless copper fittings engineered for leak-free silver and brass brazing",
+      "Includes 90° elbows, 45° elbows, return bends, and coupling sockets",
+      "Uniform wall thickness rated for high-pressure R410A, R32, and R22 lines",
+      "Available in full fractional sizes from 1/4\" up to 2 1/8\""
+    ],
+    packaging: "Sealed poly packs by size / Bulk wholesale cartons",
+    bulkAvailable: true
+  },
+  {
+    id: "prod-04",
+    name: "Fridge & Freezer Hermetic Compressor",
+    category: "Maintenance & Spares",
+    subcategory: "Compressors",
+    image: "/images/products/fridge-compressors2.jpg",
+    price: "₦75,000",
+    featured: true,
+    badge: "OEM Genuine",
+    shortSpec: "High-efficiency hermetic compressor engineered for domestic refrigerators, deep freezers, and display chillers.",
+    specs: [
+      "Reliable starting torque designed for Nigerian grid and generator voltage",
+      "Compatible with standard R134a and R600a refrigeration systems",
+      "Quiet, low-vibration hermetic shell built for continuous duty cycles",
+      "Supplied complete with mounting rubber grommets, relay, and overload protector"
+    ],
+    packaging: "Individual factory box / Bulk palletized stock",
+    bulkAvailable: true
+  },
+  {
+    id: "prod-05",
     name: "EMKARATE RL 100H Synthetic POE Refrigeration Lubricant (5L)",
     category: "Gases & Chemicals",
     subcategory: "Compressor Lubricant",
     image: "/images/products/product_2.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    featured: true,
     badge: "OEM Approved",
     shortSpec: "High-grade Polyol Ester (POE) synthetic lubricant for HFC refrigeration and AC compressors.",
     specs: [
@@ -76,13 +133,70 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-03",
+    id: "prod-06",
+    name: "VALUE High-Vacuum Pump with Built-In Gauge",
+    category: "Tools & Gauges",
+    subcategory: "Vacuum Equipment",
+    image: "/images/products/vacuum-pump.jpg",
+    price: "Wholesale & Bulk Price on Request",
+    featured: true,
+    badge: "VALUE Original",
+    shortSpec: "High-efficiency rotary vane vacuum pump with integrated pressure gauge and solenoid valve for deep AC evacuation.",
+    specs: [
+      "Built-in analog vacuum gauge for instant micron and pressure monitoring",
+      "Integrated anti-suckback solenoid valve prevents oil backflow on power loss",
+      "Large oil sight glass and finned aluminum housing for cool continuous operation",
+      "Ideal for R410A, R32, R134a, and R22 split, commercial, and cold room evacuation"
+    ],
+    packaging: "Heavy-duty branded carton with foam insert & vacuum oil",
+    bulkAvailable: true
+  },
+  {
+    id: "prod-07",
+    name: "Westron Coil Safe Neutral A/C Evaporator Cleaner (3.78L)",
+    category: "Gases & Chemicals",
+    subcategory: "Chemical Cleaners",
+    image: "/images/products/product_6.png",
+    price: "Wholesale & Bulk Price on Request",
+    featured: true,
+    badge: "Coil Protection",
+    shortSpec: "External self-rinsing neutral coil cleaner that dissolves dirt, grease, and oxidation on indoor evaporators.",
+    specs: [
+      "Biodegradable, non-toxic, and odorless neutral formula",
+      "Contains active corrosion inhibitors protecting aluminum fins",
+      "Can be diluted 1:3 up to 1:5 parts with water for maximum economy",
+      "VOC compliant and meets international HVAC environmental standards"
+    ],
+    packaging: "1 Gallon (3.78L) jug / 4 jugs per wholesale case",
+    bulkAvailable: true
+  },
+  {
+    id: "prod-08",
+    name: "Westron Com Koil External Condenser Coil Cleaner (3.78L)",
+    category: "Gases & Chemicals",
+    subcategory: "Chemical Cleaners",
+    image: "/images/products/coil-cleaning.jpg",
+    price: "₦25,000",
+    featured: true,
+    badge: "Heavy Duty",
+    shortSpec: "Acid-based external condenser coil cleaner and brightener that eliminates dirt, grease, and heavy oxidation.",
+    specs: [
+      "Penetrating foaming action removes baked-on grime, grease, and oxide buildup",
+      "Brightens and restores aluminum and copper outdoor condenser coils",
+      "Formulated with metal fatigue and corrosion inhibitors",
+      "Safe for copper and aluminum finned coils when diluted as directed"
+    ],
+    packaging: "1 Gallon (3.78L) bottle / 4 gallons per wholesale case",
+    bulkAvailable: true
+  },
+  {
+    id: "prod-09",
     name: "ABB System pro M compact 4-Pole Circuit Breaker / Switch",
     category: "Maintenance & Spares",
     subcategory: "Electrical Controls",
     image: "/images/products/product_3.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    featured: true,
     badge: "Commercial Grade",
     shortSpec: "Industrial multi-pole compact breaker for heavy-duty 3-phase AC chillers and cold rooms.",
     specs: [
@@ -95,13 +209,13 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-04",
+    id: "prod-10",
     name: "R410A High-Pressure Refrigerant Charging Hoses Set",
     category: "Tools & Gauges",
     subcategory: "Charging Equipment",
     image: "/images/products/product_4.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    featured: true,
     badge: "High Pressure",
     shortSpec: "Color-coded 3-hose set (Red, Yellow, Blue) with 800 PSI working / 4000 PSI burst pressure.",
     specs: [
@@ -114,13 +228,13 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-05",
+    id: "prod-11",
     name: "Refrigeration High/Low Dual Pressure Controller Switch",
     category: "Valves & Controls",
     subcategory: "Safety Controls",
     image: "/images/products/product_5.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    featured: true,
     badge: "System Protection",
     shortSpec: "Automatic safety cutout switch protecting compressors from high discharge or low suction pressure.",
     specs: [
@@ -133,32 +247,13 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-06",
-    name: "Westron Coil Safe Neutral A/C Evaporator Cleaner (3.78L)",
-    category: "Gases & Chemicals",
-    subcategory: "Chemical Cleaners",
-    image: "/images/products/product_6.png",
-    price: "Wholesale & Bulk Price on Request",
-    featured: false,
-    badge: "Coil Protection",
-    shortSpec: "External self-rinsing specialized coil cleaner that dissolves dirt, grease, and oxidation.",
-    specs: [
-      "Biodegradable, non-toxic, and odorless neutral formula",
-      "Contains active corrosion inhibitors protecting aluminum fins",
-      "Can be diluted 1:3 up to 1:5 parts with water for maximum economy",
-      "VOD meets international HVAC environmental standards"
-    ],
-    packaging: "1 Gallon (3.78L) jug / 4 jugs per wholesale case",
-    bulkAvailable: true
-  },
-  {
-    id: "prod-07",
-    name: "Emerson Drier",
+    id: "prod-12",
+    name: "Emerson EK Liquid Line Filter Drier (1/2\" SAE Flare)",
     category: "Valves & Controls",
     subcategory: "Filter Driers",
     image: "/images/products/product_7.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    featured: true,
     badge: "Moisture Trap",
     shortSpec: "Compact solid-core filter drier for moisture and acid removal in refrigeration lines.",
     specs: [
@@ -171,32 +266,32 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-01",
-    name: "Fridge Compressor",
+    id: "prod-13",
+    name: "Hermetic Refrigerator & Deep Freezer Compressors",
     category: "Maintenance & Spares",
-    subcategory: "Service Accessories",
+    subcategory: "Compressors",
     image: "/images/products/fridge-compressors.jpg",
     price: "Wholesale & Bulk Price on Request",
     featured: true,
-    badge: "Service Essential",
-    shortSpec: "",
+    badge: "Wholesale Stock",
+    shortSpec: "Full range of hermetic reciprocating compressors for domestic fridges, chest freezers, and commercial chillers.",
     specs: [
-      "Fits split ACs with circumference under 2.4 meters",
-      "Environmental protection fabric, non-toxic and odor-free",
-      "Integrated drainage funnel with leak-proof pipe outlet",
-      "Washable, reusable, and durable for routine technician servicing"
+      "Available across fractional capacities (1/8 HP, 1/6 HP, 1/5 HP, 1/4 HP, 1/3 HP, 1/2 HP)",
+      "Compatible with R134a and R600a refrigeration systems",
+      "Low-noise, high-torque start engineered for unstable grid voltage",
+      "Supplied complete with mounting rubber grommets, relay, and overload protector"
     ],
-    packaging: "Individual zip pouch / 50 pcs per wholesale carton",
+    packaging: "Individual factory carton / Palletized wholesale stock",
     bulkAvailable: true
   },
   {
-    id: "prod-09",
+    id: "prod-14",
     name: "MOTOROL REFRIN 134A Automotive & Commercial AC Oil (3.78L)",
     category: "Gases & Chemicals",
     subcategory: "Compressor Lubricant",
     image: "/images/products/product_9.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    featured: true,
     badge: "High Performance",
     shortSpec: "Premium synthetic automotive and light commercial AC compressor lubricant for R134a.",
     specs: [
@@ -209,51 +304,32 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-10",
+    id: "prod-15",
     name: "Air Conditioning Deep Cleaning Cover Q-532 with Drainage Spout",
     category: "Maintenance & Spares",
     subcategory: "Service Accessories",
     image: "/images/products/product_10.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    featured: true,
     badge: "Technician Choice",
     shortSpec: "Elastic corded waterproof split AC washing jacket with extra-long drainage hose.",
     specs: [
-      "Elastic elasticated rim for secure hugging around indoor units",
+      "Elasticated rim for a tight, secure seal around indoor split AC units",
       "Heavy gauge PVC waterproof coating prevents wall splashes",
-      "Integrated conical water drain funnel",
+      "Integrated conical water drain funnel with outlet hose",
       "Essential toolkit item for HVAC cleaning service contractors"
     ],
     packaging: "Storage zipper pouch / 50 pcs per box",
     bulkAvailable: true
   },
   {
-    id: "prod-11",
-    name: "Westron R-507A Refrigerant Gas Cylinder (Pentafluoroethane)",
-    category: "Gases & Chemicals",
-    subcategory: "Refrigerant Gases",
-    image: "/images/products/product_11.png",
-    price: "Wholesale & Bulk Price on Request",
-    featured: false,
-    badge: "100% Pure Gas",
-    shortSpec: "High-performance HFC refrigerant for low and medium temperature commercial refrigeration.",
-    specs: [
-      "Westron genuine sealed cylinder with QR-code security verification",
-      "Blend of HFC-125 and HFC-143a (non-ozone depleting)",
-      "Zero temperature glide for stable evaporator performance",
-      "Ideal for supermarkets, cold storage warehouses, and ice machines"
-    ],
-    packaging: "Factory sealed disposable cylinder with protective carton",
-    bulkAvailable: true
-  },
-  {
-    id: "prod-12",
-    name: "Vibration tube",
+    id: "prod-16",
+    name: "Stainless Steel Braided Vibration Eliminator / Tube",
     category: "Copper & Piping",
     subcategory: "Vibration Dampers",
     image: "/images/products/product_12.png",
     price: "₦8,000 - ₦27,000",
-    sizeRange: "3/8\" to 15/8\"",
+    sizeRange: "3/8\" to 1 5/8\"",
     featured: true,
     badge: "Shockproof",
     shortSpec: "Flexible corrugated metal hose with stainless braid and copper sweat connections.",
@@ -267,32 +343,13 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-13",
-    name: "AmTape Self-Adhesive Elastomeric Insulating Foam Tape",
-    category: "Insulation & Tapes",
-    subcategory: "Foam Tapes",
-    image: "/images/products/product_13.png",
-    price: "Wholesale & Bulk Price on Request",
-    featured: false,
-    badge: "Top Seller",
-    shortSpec: "Closed-cell nitrile rubber insulating tape for valves, tees, and tight AC pipe connections.",
-    specs: [
-      "Strong self-adhesive backing adheres firmly to clean copper and brass",
-      "High water vapor resistance prevents condensation and metal corrosion",
-      "Excellent thermal insulation properties slashing energy loss",
-      "Easy peel-and-stick application around bends and fittings"
-    ],
-    packaging: "30 rolls per wholesale carton",
-    bulkAvailable: true
-  },
-  {
-    id: "prod-14",
-    name: "A/C Wrapping tape",
+    id: "prod-17",
+    name: "A/C Non-Adhesive Copper Pipe Wrapping Tape",
     category: "Insulation & Tapes",
     subcategory: "Pipe Wrapping",
     image: "/images/products/product_14.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    featured: true,
     badge: "Outdoor Protection",
     shortSpec: "UV-stabilized ribbed vinyl wrapping tape protecting rubber insulation from sun degradation.",
     specs: [
@@ -305,70 +362,70 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-15",
-    name: "AmTape Closed-Cell Thermal Insulation Foam Tape Roll",
+    id: "prod-18",
+    name: "Gulf-O-Flex Self-Adhesive Reinforcement Insulation Tape",
     category: "Insulation & Tapes",
     subcategory: "Foam Tapes",
-    image: "/images/products/product_15.png",
+    image: "/images/products/amflex-tape.jpg",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    featured: true,
     badge: "Condensation Proof",
-    shortSpec: "High-density flexible foam tape designed for HVAC ducting and refrigeration lines.",
+    shortSpec: "Closed-cell self-adhesive elastomeric foam tape (3mm x 50mm x 10m) for AC piping and valves.",
     specs: [
-      "Wide temperature resistance range (-40°C to +90°C)",
-      "Prevents sweating on suction lines in high-humidity Nigerian weather",
-      "Reinforced release liner for quick, clean peeling",
-      "Standard 2\" width and 30ft roll length"
+      "Standard roll dimension: 3mm thickness x 50mm width x 10m length",
+      "Closed-cell elastomeric structure prevents condensation and metal corrosion",
+      "Strong self-adhesive backing sticks firmly to copper, brass, and ducts",
+      "UV-resistant, weather-resistant, and energy-saving thermal barrier"
     ],
-    packaging: "Box of 24 rolls / Bulk pallet orders",
+    packaging: "Individual blue retail box / Wholesale master carton",
     bulkAvailable: true
   },
   {
-    id: "prod-16",
-    name: "Flux Powder",
-    category: "Insulation & Tapes",
-    subcategory: "Foam Tapes",
+    id: "prod-19",
+    name: "Brazing Flux Powder (Star Welding Consumables)",
+    category: "Tools & Gauges",
+    subcategory: "Welding & Brazing",
     image: "/images/products/flux-powder.jpg",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
-    badge: "Weather Proof",
-    shortSpec: "Adheres securely to all metal surfaces for heating, ventilation, and air-conditioning.",
+    featured: true,
+    badge: "Brazing Essential",
+    shortSpec: "High-activity silver and brass brazing flux powder for clean, oxide-free copper and brass pipe joints.",
     specs: [
-      "Prevents condensation and metal corrosion on copper lines",
-      "Energy saving with exceptional thermal conductivity resistance",
-      "Excellent UV and weather resistance for indoor & outdoor use",
-      "Neat, professional finish favored by commercial contractors"
+      "Dissolves surface oxides during high-temperature copper-to-brass brazing",
+      "Promotes smooth capillary filler rod flow for strong, leak-free joints",
+      "Packed in moisture-resistant 250g resealable screw-top jars",
+      "Essential consumable for HVAC piping installation and compressor replacement"
     ],
-    packaging: "Individual display box / 30 boxes per carton",
+    packaging: "250g jar / 40 jars (10kg) per wholesale carton",
     bulkAvailable: true
   },
   {
-    id: "prod-17",
-    name: "Amflex Insulation Sheet",
+    id: "prod-20",
+    name: "Amaflex Elastomeric Thermal Insulation Sheet Roll",
     category: "Insulation & Tapes",
-    subcategory: "Foam Tapes",
+    subcategory: "Sheet & Duct Insulation",
     image: "/images/products/amflex-insulation-sheet.jpg",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
-    badge: "Gulf-O-Flex",
-    shortSpec: "The closed-cell structure makes Gulf-O-flex tape ideal for all AC and ventilation piping.",
+    featured: true,
+    badge: "Thermal & Acoustic",
+    shortSpec: "Flexible closed-cell elastomeric rubber insulation sheet rolls for HVAC air ducts, chillers, and large pipes.",
     specs: [
-      "Closed-cell elastomeric structure for zero vapor permeability",
-      "Prevents metal pipe corrosion and sweating",
-      "Adheres strongly to all metal pipes, galvanized ducts, and rubber tubes",
-      "Genuine Rubber World Industries UAE manufacturing standard"
+      "Closed-cell nitrile rubber structure blocks moisture vapor and prevents sweating",
+      "Reduces thermal heat gain/loss and dampens duct airflow noise",
+      "Flexible wide sheet cuts easily to wrap rectangular ducts, tanks, and valves",
+      "Available in standard thicknesses (6mm, 9mm, 13mm, 19mm, 25mm)"
     ],
-    packaging: "Branded box packaging / Bulk distributor crates",
+    packaging: "Full factory insulation rolls / Bulk warehouse stacks",
     bulkAvailable: true
   },
   {
-    id: "prod-18",
+    id: "prod-21",
     name: "GLOUR Oxy-Acetylene / Propane Gas Brazing Torch Gun Kit",
     category: "Tools & Gauges",
     subcategory: "Welding & Brazing",
     image: "/images/products/product_18.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    featured: true,
     badge: "Brazing Master",
     shortSpec: "Heavy-duty dual valve welding and copper tube brazing torch gun for refrigeration technicians.",
     specs: [
@@ -381,51 +438,13 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-19",
-    name: "Vacuum Pump",
-    category: "Copper & Piping",
-    subcategory: "Vibration Dampers",
-    image: "/images/products/vacuum-pump.jpg",
-    price: "Wholesale & Bulk Price on Request",
-    featured: false,
-    badge: "Large Diameter",
-    shortSpec: "Large 2-inch diameter vibration damper for central chillers and VRF refrigeration packages.",
-    specs: [
-      "2\" ODF heavy copper sweat ends",
-      "Deeply corrugated bronze/stainless internal flexible hose",
-      "Rated for high-pressure suction and discharge lines",
-      "Burst pressure exceeds 2500 PSI for commercial safety"
-    ],
-    packaging: "Heavy reinforced box packaging",
-    bulkAvailable: true
-  },
-  /*   {
-      id: "prod-20",
-      name: "EMERSON Thermostatic Expansion Valve (TXV) with Equalizer",
-      category: "Valves & Controls",
-      subcategory: "Expansion Valves",
-      image: "/images/products/product_20.png",
-      price: "Wholesale & Bulk Price on Request",
-      featured: true,
-      badge: "EMERSON Original",
-      shortSpec: "Precision refrigerant metering valve with external equalizer for balanced cooling cycles.",
-      specs: [
-        "Emerson Climate Technologies genuine manufacturing",
-        "Brass forged body with stainless steel power element",
-        "Maintains constant superheat across fluctuating evaporator loads",
-        "Ideal for walk-in cold rooms, freezers, and commercial air handlers"
-      ],
-      packaging: "Genuine Emerson branded box with instruction sheet",
-      bulkAvailable: true
-    }, */
-  {
-    id: "prod-21",
+    id: "prod-22",
     name: "SH-466 1-Way Manifold Pressure Gauge (R410A / R22 / R134a / R404A)",
     category: "Tools & Gauges",
     subcategory: "Gauges & Manifolds",
     image: "/images/products/product_21.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    featured: true,
     badge: "Multi-Refrigerant",
     shortSpec: "Shock-resistant single-gauge manifold with rubber boot and brass handwheel valve.",
     specs: [
@@ -438,8 +457,8 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-22",
-    name: "Charging Valve",
+    id: "prod-23",
+    name: "Copper Access Pin / Charging Valve (1/4\" SAE)",
     category: "Copper & Piping",
     subcategory: "Fittings & Valves",
     image: "/images/products/product_22.png",
@@ -457,32 +476,33 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-23",
-    name: "Amaflex tube insulation",
+    id: "prod-24",
+    name: "Amaflex Closed-Cell Rubber Pipe Insulation Tube",
     category: "Insulation & Tapes",
     subcategory: "Pipe Insulation",
     image: "/images/products/amflex-insulation-tube.jpg",
     price: "₦2,600 - ₦9,000",
+    sizeRange: "1/4\" to 1 3/8\"",
     featured: true,
     badge: "Thermal Barrier",
     shortSpec: "High-grade flexible elastomeric foam tube for copper pipe thermal insulation.",
     specs: [
-      "1/4 - 13/8. inner diameter for standard split AC liquid/suction lines",
-      "Closed-cell structure prevents moisture absorption and sweating",
-      "Built-in fire retardant properties meeting safety regulations",
-      "Supplied in standard 6-foot lengths (bundles of 50 tubes)"
+      "1/4\" to 1 3/8\" inner diameter for standard split AC liquid and suction lines",
+      "Closed-cell structure prevents moisture absorption and pipe sweating",
+      "Built-in fire retardant properties meeting HVAC safety standards",
+      "Supplied in standard 6-foot lengths for clean line-set coverage"
     ],
-    packaging: "Bundles of 50 pcs / wholesale warehouse dispatch",
+    packaging: "Carton bundles / Wholesale warehouse dispatch",
     bulkAvailable: true
   },
   {
-    id: "prod-24",
+    id: "prod-25",
     name: "Aris-Mic Anti-Vibration Heavy-Duty Rubber Isolator Pads (4\" x 4\")",
     category: "Maintenance & Spares",
     subcategory: "Mounting Accessories",
     image: "/images/products/product_24.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    featured: true,
     badge: "Vibration Free",
     shortSpec: "High-density composite rubber vibration damping pads for AC outdoor units.",
     specs: [
@@ -495,7 +515,7 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-25",
+    id: "prod-26",
     name: "MOTOROL RINVAC High Performance Vacuum Pump Oil (1L)",
     category: "Gases & Chemicals",
     subcategory: "Compressor Lubricant",
@@ -514,13 +534,13 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-26",
+    id: "prod-27",
     name: "VALUE VE115N / VE125N Professional Rotary Vane Vacuum Pump",
     category: "Tools & Gauges",
     subcategory: "Vacuum Equipment",
     image: "/images/products/product_26.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    featured: true,
     badge: "Industry Standard",
     shortSpec: "Reliable single-stage rotary vacuum pump complete with lubricating oil bottle.",
     specs: [
@@ -533,13 +553,13 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-27",
+    id: "prod-28",
     name: "HONGSEN HS-536C Vibration-Proof Dual Manifold Gauge Set",
     category: "Tools & Gauges",
     subcategory: "Gauges & Manifolds",
     image: "/images/products/product_27.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    featured: true,
     badge: "Complete Kit",
     shortSpec: "Dual gauge manifold with visual sight glass, hanging hook, and 3-color charging hoses.",
     specs: [
@@ -552,13 +572,13 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-28",
+    id: "prod-29",
     name: "P.M Complete Copper Flaring and Swaging Tool Kit with Cutter",
     category: "Tools & Gauges",
     subcategory: "Flaring Tools",
     image: "/images/products/product_28.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    featured: true,
     badge: "Contractor Kit",
     shortSpec: "Professional heavy-duty flaring and swaging set in durable molded carry case.",
     specs: [
@@ -571,13 +591,13 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-29",
+    id: "prod-30",
     name: "VALUE VMG-2 Professional Dual Manifold Gauge Set with Hoses",
     category: "Tools & Gauges",
     subcategory: "Gauges & Manifolds",
     image: "/images/products/product_29.png",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    featured: true,
     badge: "VALUE Original",
     shortSpec: "Accurate anti-collision manifold gauge system in heavy-duty blow-molded case.",
     specs: [
@@ -590,14 +610,15 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-30",
+    id: "prod-31",
     name: "Refrigeration Copper Pipe Maksal Original",
     category: "Copper & Piping",
     subcategory: "Copper Tubing",
     image: "/images/products/product_30.png",
     price: "₦41,000 - ₦280,000",
+    sizeRange: "1/4\" to 3/4\"",
     featured: true,
-    badge: "Pure Copper",
+    badge: "Maksal Original",
     shortSpec: "Dehydrated, seamless soft annealed pure copper coils with sealed end plugs.",
     specs: [
       "100% pure electrolytic grade copper according to ASTM B280 standards",
@@ -609,26 +630,26 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-31",
-    name: "Cold Room Curtain",
-    category: "Insulation & Tapes",
-    subcategory: "Pipe Wrapping",
+    id: "prod-32",
+    name: "Cold Room PVC Strip Curtain Roll",
+    category: "Maintenance & Spares",
+    subcategory: "Cold Room Accessories",
     image: "/images/products/product_31.png",
     price: "₦1,200",
     featured: true,
-    badge: "Bulk Roll",
-    shortSpec: "Extra-long industrial strapping tape for bundling copper tubes, drains, and electrical cables.",
+    badge: "Cold Storage",
+    shortSpec: "Heavy-duty transparent blue flexible PVC strip curtain roll for walk-in cold rooms and freezers.",
     specs: [
-      "High tensile strength resists tearing during long pulling through conduits",
-      "Protects line sets from moisture penetration and mechanical scuffing",
-      "Large industrial core roll for high-volume commercial installations",
-      "Vibrant blue color for easy identification of refrigeration lines"
+      "Minimizes cold air escape and stabilizes temperature during door traffic",
+      "Clear blue-tinted flexible PVC ensures safe doorway visibility",
+      "Cold-resistant formulation remains pliable without cracking in sub-zero rooms",
+      "Prevents dust, insects, and warm humid air from entering cold storage"
     ],
-    packaging: "Individual shrink wrapped roll / Master carton packaging",
+    packaging: "Cut-to-length per meter or full factory roll",
     bulkAvailable: true
   },
   {
-    id: "prod-32",
+    id: "prod-33",
     name: "EMKARATE RL 68H Synthetic POE Refrigerant Lubricant (1L)",
     category: "Gases & Chemicals",
     subcategory: "Compressor Lubricant",
@@ -647,7 +668,7 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-33",
+    id: "prod-34",
     name: "GULF-O-FLEX All Weather Multi-Purpose Black PVC Tape",
     category: "Insulation & Tapes",
     subcategory: "PVC Tapes",
@@ -666,22 +687,22 @@ export const productsData = [
     bulkAvailable: true
   },
   {
-    id: "prod-34",
-    name: "Air Conditioner Bracket",
-    category: "Valves & Controls",
-    subcategory: "Safety Controls",
+    id: "prod-35",
+    name: "Air Conditioner Outdoor Wall Bracket (1–2 HP)",
+    category: "Maintenance & Spares",
+    subcategory: "Mounting Accessories",
     image: "/images/products/air-conditioner-bracket.jpg",
     price: "Wholesale & Bulk Price on Request",
-    featured: false,
+    featured: true,
     badge: "Heavy Duty",
-    shortSpec: "Combination low pressure safety cutout and high pressure protection switch.",
+    shortSpec: "Powder-coated steel L-shaped outdoor condenser mounting bracket suitable for 1 HP to 2 HP split AC units.",
     specs: [
-      "Dual independent calibrated scales for LP and HP cut-in/cut-out settings",
-      "Protects compressors from loss of refrigerant charge or blocked airflow",
-      "Supplied with standard heavy steel mounting bracket and hardware",
-      "Universal fit for air conditioners, commercial chillers, and cold rooms"
+      "Model P003 thick-gauge steel with rust-resistant white powder coating",
+      "Suitable for supporting 1.0 HP, 1.5 HP, and 2.0 HP split AC outdoor units",
+      "Pre-slotted rail holes for flexible wall alignment and secure leveling",
+      "Includes complete pack of heavy expansion bolts, washers, and mounting nuts"
     ],
-    packaging: "Protective box with mounting bracket and terminal covers",
+    packaging: "Individual retail box with bolt hardware / 10 pairs per wholesale carton",
     bulkAvailable: true
   }
 ];
