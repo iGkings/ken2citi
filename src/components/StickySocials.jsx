@@ -6,6 +6,7 @@ export default function StickySocials() {
 
   const socialLinks = [
     {
+
       name: "Instagram",
       url: "https://www.instagram.com/ken2citicooltechnicalservices?hvrq=M3ppejUwcGwxNWdk&utm_source=qr",
       bgHover: "hover:bg-gradient-to-tr hover:from-[#f09433] hover:via-[#dc2743] hover:to-[#bc1888]",
