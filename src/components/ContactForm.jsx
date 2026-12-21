@@ -14,6 +14,7 @@ export default function ContactForm({ prefilledInterest = '', showDetails = true
 
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const [errorMsg, setErrorMsg] = useState('');
 
   useEffect(() => {
     if (prefilledInterest) {
@@ -42,14 +43,49 @@ export default function ContactForm({ prefilledInterest = '', showDetails = true
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setSubmitting(true);
+    setErrorMsg('');
 
-    setTimeout(() => {
-      setSubmitting(false);
+    const host = window.location.hostname;
+    const isPreviewHost =
+      host.endsWith('.netlify.app') || host === 'localhost' || host === '127.0.0.1';
+
+    // Keep static previews (Netlify / localhost) working cleanly since they do not execute PHP
+    if (isPreviewHost) {
+      setTimeout(() => {
+        setSubmitting(false);
+        setSubmitted(true);
+      }, 600);
+      return;
+    }
+
+    try {
+      const response = await fetch('/api/send-inquiry.php', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData)
+      });
+
+      const contentType = response.headers.get('content-type') || '';
+      if (!contentType.includes('application/json')) {
+        throw new Error('Mail endpoint unavailable. Please send your inquiry via WhatsApp.');
+      }
+
+      const result = await response.json();
+      if (!response.ok || !result.success) {
+        throw new Error(result.message || 'Unable to send inquiry right now.');
+      }
+
       setSubmitted(true);
-    }, 600);
+    } catch (err) {
+      setErrorMsg(
+        err.message || 'Network error while sending inquiry. Please use WhatsApp or call our depot.'
+      );
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   const getWhatsAppSubmissionUrl = () => {
@@ -333,6 +369,12 @@ export default function ContactForm({ prefilledInterest = '', showDetails = true
                   className="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-brand-green focus:ring-2 focus:ring-brand-green/20 outline-none text-xs sm:text-sm text-brand-charcoal transition resize-y"
                 ></textarea>
               </div>
+
+              {errorMsg && (
+                <div className="p-3 rounded-xl bg-red-50 border border-red-200 text-xs font-semibold text-red-700">
+                  {errorMsg}
+                </div>
+              )}
 
               {/* Submit */}
               <button
