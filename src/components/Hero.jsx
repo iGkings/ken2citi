@@ -1,18 +1,18 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  ChevronLeft, 
-  ChevronRight, 
-  ArrowRight, 
-  PhoneCall, 
-  MessageCircle, 
-  Sparkles, 
-  ShieldCheck, 
-  CheckCircle2, 
-  Package, 
-  Truck, 
-  Wrench, 
-  Award 
+import {
+  ChevronLeft,
+  ChevronRight,
+  ArrowRight,
+  PhoneCall,
+  MessageCircle,
+  Sparkles,
+  ShieldCheck,
+  CheckCircle2,
+  Package,
+  Truck,
+  Wrench,
+  Award
 } from 'lucide-react';
 import { companyContactInfo } from '../data/products';
 
@@ -31,8 +31,8 @@ export default function Hero() {
       primaryCta: { text: "Browse Wholesale Catalogue", link: "/products" },
       secondaryCta: { text: "Request Bulk Price List", link: "/contact" },
       productsPreview: [
-        { img: "/images/products/product_11.png", name: "Westron R-507A Gas", tag: "100% Pure Gas" },
-        { img: "/images/products/product_26.png", name: "VALUE Vacuum Pump", tag: "OEM Certified" },
+        { img: "/images/products/Fiber-glass.jpeg", name: "Fiber Glass", tag: "100% Quality" },
+        { img: "/images/products/coil-cleaning.jpg", name: "Westron Com Koil External", tag: "100% Clean&Pure" },
         { img: "/images/products/product_30.png", name: "Pancake Copper Coils", tag: "Pure Copper" }
       ],
       features: ["Wholesale & Bulk Cartons", "Immediate Ebute-Metta Pickup", "Nationwide Logistics"]
@@ -46,9 +46,9 @@ export default function Hero() {
       primaryCta: { text: "View Gases & Chemicals", link: "/products" },
       secondaryCta: { text: "Inquire via WhatsApp", link: "whatsapp" },
       productsPreview: [
-        { img: "/images/products/product_11.png", name: "Westron Gas Cylinders", tag: "Factory Sealed" },
+        { img: "/images/products/product_6.png", name: "Westron Gas Cylinders", tag: "Factory Sealed" },
         { img: "/images/products/product_2.png", name: "EMKARATE RL 100H (5L)", tag: "Synthetic POE" },
-        { img: "/images/products/product_6.png", name: "Westron Coil Safe", tag: "Neutral Cleaner" }
+        { img: "/images/products/product_14.png", name: "A/C Non-Adhesive Copper Pipe Wrapping Tape", tag: "Neutral Cleaner" }
       ],
       features: ["Guaranteed Pure HFC Gases", "Emkarate RL 68H & 100H", "Westron Chemical Cleaners"]
     },
@@ -61,14 +61,44 @@ export default function Hero() {
       primaryCta: { text: "Explore Technical Tools", link: "/products" },
       secondaryCta: { text: "Contact Sales Desk", link: "/contact" },
       productsPreview: [
-        { img: "/images/products/product_26.png", name: "VALUE Rotary Pump", tag: "VE115N / VE125N" },
-        { img: "/images/products/product_27.png", name: "HONGSEN Dual Gauge", tag: "Vibration-Proof" },
-        { img: "/images/products/product_28.png", name: "P.M Flaring Kit", tag: "Complete Set" }
+        { img: "/images/products/copper-staight-pip.jpg ", name: "VALUE Rotary Pump", tag: "VE115N / VE125N" },
+        { img: "/images/products/product_9.png", name: "MOTOROL REFRIN 134A", tag: "OEM Certified" },
+        { img: "/images/products/product_16.png", name: "P.M Flaring Kit", tag: "Complete Set" }
       ],
       features: ["VALUE & HONGSEN Importer", "Hard Molded Carry Cases", "Standard EU/NG Voltage"]
     },
     {
       id: 3,
+      badge: "ASTM B280 Certified Pure Copper Tubing",
+      title: "Copper Coils, Brass Fittings, Insulation & Appliance Spares",
+      highlightText: "Copper Tubing & Spares",
+      subtitle: "Dehydrated pancake copper coils, Emerson expansion valves, vibration absorbers, AmTape and Gulf-O-flex insulation foam, plus washing machine and vacuum cleaner replacement components.",
+      primaryCta: { text: "View Copper & Spare Parts", link: "/products" },
+      secondaryCta: { text: "Order Bulk Supplies", link: "/contact" },
+      productsPreview: [
+        { img: "/images/products/copper-elbow-socket.jpg", name: "Copper Elbow Socket", tag: "100% Clean&Pure" },
+        { img: "/images/products/product_20.png", name: "EMERSON Expansion Valve", tag: "TXV Valve" },
+        { img: "/images/products/product_13.png", name: "AmTape Foam Tape", tag: "Elastomeric" }
+      ],
+      features: ["100% Dehydrated Copper", "Washing Machine Parts", "Gulf-O-flex Distributor"]
+    },
+    {
+      id: 4,
+      badge: "Ebute-Metta Lagos Wholesale Hub • BN 2439593",
+      title: "Direct Wholesale & Bulk Supplies of Cooling Systems & Parts",
+      highlightText: "Wholesale & Bulk Supplies",
+      subtitle: "Ken2Citi Cool Technical Services is Nigeria's trusted stockist of refrigeration gases, compressors, pancake copper coils, precision HVAC tools, and household appliance spares.",
+      primaryCta: { text: "Browse Wholesale Catalogue", link: "/products" },
+      secondaryCta: { text: "Request Bulk Price List", link: "/contact" },
+      productsPreview: [
+        { img: "/images/products/fridge-compressors2.jpg", name: "Fridge & Freezer Hermetic Compressor", tag: "100% Pure Gas" },
+        { img: "/images/products/product_26.png", name: "VALUE Vacuum Pump", tag: "OEM Certified" },
+        { img: "/images/products/product_30.png", name: "Pancake Copper Coils", tag: "Pure Copper" }
+      ],
+      features: ["Wholesale & Bulk Cartons", "Immediate Ebute-Metta Pickup", "Nationwide Logistics"]
+    },
+    {
+      id: 5,
       badge: "ASTM B280 Certified Pure Copper Tubing",
       title: "Copper Coils, Brass Fittings, Insulation & Appliance Spares",
       highlightText: "Copper Tubing & Spares",
@@ -107,7 +137,7 @@ export default function Hero() {
   const current = slides[currentSlide];
 
   return (
-    <section 
+    <section
       className="relative overflow-hidden bg-gradient-to-b from-slate-50 via-white to-white pt-6 pb-14 lg:pt-10 lg:pb-20 border-b border-slate-100"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
@@ -117,15 +147,15 @@ export default function Hero() {
       <div className="absolute top-1/3 left-10 w-72 h-72 bg-brand-yellow/10 rounded-full blur-3xl pointer-events-none -z-10" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* Slider Frame */}
         <div className="relative">
-          
+
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center min-h-[460px]">
-            
+
             {/* Left Column: Headlines & Actions */}
             <div className="lg:col-span-7 flex flex-col items-start text-left z-10">
-              
+
               {/* Badge Tag */}
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200/70 text-brand-green text-xs sm:text-sm font-semibold mb-4 shadow-sm animate-fadeIn">
                 <span className="flex h-2 w-2 rounded-full bg-brand-green animate-pulse"></span>
@@ -191,10 +221,10 @@ export default function Hero() {
             {/* Right Column: Visual Product Showcase Carousel Card */}
             <div className="lg:col-span-5 relative flex justify-center">
               <div className="w-full max-w-md lg:max-w-none">
-                
+
                 {/* Visual Showcase Card */}
                 <div className="bg-white rounded-3xl p-6 shadow-soft-lg border border-slate-200/80 transition-all duration-300 relative overflow-hidden">
-                  
+
                   {/* Top Header of Card */}
                   <div className="flex justify-between items-center mb-4 pb-3 border-b border-slate-100">
                     <div className="flex items-center gap-2">
@@ -233,7 +263,7 @@ export default function Hero() {
                   {/* Thumbnails Row of other products in this slide */}
                   <div className="grid grid-cols-2 gap-3 mt-4">
                     {current.productsPreview.slice(1, 3).map((item, idx) => (
-                      <div 
+                      <div
                         key={idx}
                         className="flex items-center gap-2.5 p-2 rounded-xl bg-slate-50 border border-slate-200/70"
                       >
@@ -280,7 +310,7 @@ export default function Hero() {
 
           {/* Slider Controls: Arrows & Indicators */}
           <div className="mt-8 flex items-center justify-between border-t border-slate-100 pt-4">
-            
+
             {/* Prev / Next Arrows */}
             <div className="flex items-center gap-2">
               <button
@@ -305,11 +335,10 @@ export default function Hero() {
                 <button
                   key={index}
                   onClick={() => setCurrentSlide(index)}
-                  className={`h-2.5 rounded-full transition-all duration-300 ${
-                    currentSlide === index
-                      ? 'w-8 bg-gradient-to-r from-brand-green to-amber-500'
-                      : 'w-2.5 bg-slate-300 hover:bg-slate-400'
-                  }`}
+                  className={`h-2.5 rounded-full transition-all duration-300 ${currentSlide === index
+                    ? 'w-8 bg-gradient-to-r from-brand-green to-amber-500'
+                    : 'w-2.5 bg-slate-300 hover:bg-slate-400'
+                    }`}
                   aria-label={`Go to slide ${index + 1}`}
                 />
               ))}
